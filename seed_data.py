@@ -227,7 +227,7 @@ def get_seed_posts():
 
 CATEGORIES_META = [
     {"slug": "travel", "name": "Travel", "tagline": "Slow journeys across America and beyond.", "color": "#839788"},
-    {"slug": "tech", "name": "Tech", "tagline": "Calm tools for a noisy world.", "color": "#5C6B6D"},
+    {"slug": "tech", "name": "Technology", "tagline": "Calm tools for a noisy world.", "color": "#5C6B6D"},
     {"slug": "finance", "name": "Finance", "tagline": "Patient money for thoughtful lives.", "color": "#C6A28A"},
     {"slug": "products", "name": "Products", "tagline": "Considered things, tested honestly.", "color": "#9C8B7A"},
     {"slug": "sports", "name": "Sports", "tagline": "Calm takes on the games we love.", "color": "#6E8B7E"},
